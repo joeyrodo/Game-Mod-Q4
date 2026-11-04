@@ -1,0 +1,83 @@
+Version 3
+// entity 0
+{
+"classname" "worldspawn"
+// primitive 0
+{
+ brushDef3
+ {
+  ( 0 0 -1 -72 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 0 0 1 -1016 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 0 -1 0 -1856 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 1 0 0 -2504 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 0 1 0 -2112 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( -1 0 0 2480 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+ }
+}
+// primitive 1
+{
+ brushDef3
+ {
+  ( 0 0 -1 -64 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 0 0 1 -1024 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 0 -1 0 -1856 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 1 0 0 2352 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 0 1 0 -2112 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( -1 0 0 -2376 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+ }
+}
+// primitive 2
+{
+ brushDef3
+ {
+  ( -1 0 0 -2368 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 0 1 0 -2120 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 1 0 0 -2496 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 0 -1 0 2096 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 0 0 1 -1024 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 0 0 -1 -64 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+ }
+}
+// primitive 3
+{
+ brushDef3
+ {
+  ( 0 0 -1 1008 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 0 0 1 -1032 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 0 -1 0 -1864 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 1 0 0 -2504 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 0 1 0 -2120 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( -1 0 0 -2376 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+ }
+}
+// primitive 4
+{
+ brushDef3
+ {
+  ( 0 0 -1 -64 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 0 0 1 -1024 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 0 -1 0 -1864 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 1 0 0 -2496 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( 0 1 0 1840 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+  ( -1 0 0 -2368 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/skies/canyonclouds_sky"
+ }
+}
+// primitive 5
+{
+ brushDef3
+ {
+  ( -1 0 0 -2368 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/rock/sharprock_to_sand"
+  ( 0 1 0 -2112 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/rock/sharprock_to_sand"
+  ( 1 0 0 -2496 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/rock/sharprock_to_sand"
+  ( 0 -1 0 -1856 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/rock/sharprock_to_sand"
+  ( 0 0 1 8 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/rock/sharprock_to_sand"
+  ( 0 0 -1 -40 ) ( ( 0.00390625 0 0 ) ( 0 0.00390625 0 ) ) "textures/rock/sharprock_to_sand"
+ }
+}
+}
+// entity 1
+{
+"classname" "info_player_start"
+"name" "info_player_start_1"
+"origin" "0 0 8"
+}

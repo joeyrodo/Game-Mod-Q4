@@ -1,0 +1,4 @@
+"Autosave survivor"
+"^:Map Start	^0survivor"
+""
+nooverwrite
